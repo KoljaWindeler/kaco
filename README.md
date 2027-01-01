@@ -50,7 +50,7 @@ custom_components/kaco/const.py
 
 # Setup
 
-All you need to have the ip adress of the inverter. This is show on the actual device display.
+All you need to have the ip address of the inverter. This is show on the actual device display.
 
 ## Configuration options
 
